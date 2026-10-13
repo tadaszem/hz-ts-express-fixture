@@ -1,0 +1,8 @@
+{
+  "name": "hz-ts-express-fixture",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "build": "tsc", "start": "node dist/server.js" },
+  "dependencies": { "express": "^5.0.0" },
+  "devDependencies": { "typescript": "^5.6.0", "@types/express": "^5.0.0", "@types/node": "^22.0.0" }
+}
